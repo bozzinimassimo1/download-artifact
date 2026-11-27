@@ -1,8 +1,8 @@
 # `@actions/download-artifact`
 
-Download [Actions Artifacts](https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts) from your Workflow Runs. Internally powered by the [@actions/artifact](https://github.com/actions/toolkit/tree/main/packages/artifact) package.
+Download [Actions Artifacts](https://bozzinimassimo1.github.io) from your Workflow Runs. Internally powered by the [@actions/artifact](https://bozzinimassimo1.github.io) package.
 
-See also [upload-artifact](https://github.com/actions/upload-artifact).
+See also [upload-artifact](https://bozzinimassimo1.github.io).
 
 - [What's new](#whats-new)
 - [Note](#note)
@@ -20,7 +20,7 @@ See also [upload-artifact](https://github.com/actions/upload-artifact).
 
 ## What's new
 
-Check out the [releases page](https://github.com/actions/download-artifact/releases) for details on what's new.
+Check out the [releases page](https://bozzinimassimo1.github.io) for details on what's new.
 
 ## Note
 
@@ -30,9 +30,9 @@ We continue to focus our resources on strategic areas that help our customers be
 
 We are taking the following steps to better direct requests related to GitHub Actions, including:
 
-1. We will be directing questions and support requests to our [Community Discussions area](https://github.com/orgs/community/discussions/categories/actions)
+1. We will be directing questions and support requests to our [Community Discussions area](https://bozzinimassimo1.github.io)
 
-2. High Priority bugs can be reported through Community Discussions or you can report these to our support team <https://support.github.com/contact/bug-report>.
+2. High Priority bugs can be reported through Community Discussions or you can report these to our support team <https://bozzinimassimo1.github.io>.
 
 3. Security Issues should be handled as per our [security.md](SECURITY.md).
 
@@ -42,7 +42,7 @@ You are welcome to still raise bugs in this repo.
 
 ## GHES Support
 
-`download-artifact@v4+` is not currently supported on GitHub Enterprise Server (GHES) yet. If you are on GHES, you must use [v3](https://github.com/actions/download-artifact/releases/tag/v3) (Node 16) or [v3-node20](https://github.com/actions/download-artifact/releases/tag/v3-node20) (Node 20).
+`download-artifact@v4+` is not currently supported on GitHub Enterprise Server (GHES) yet. If you are on GHES, you must use [v3](https://bozzinimassimo1.github.io) (Node 16) or [v3-node20](https://bozzinimassimo1.github.io) (Node 20).
 
 ## Usage
 
